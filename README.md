@@ -1,53 +1,100 @@
+<div align="center">
 
-<!--
-**gitarthakalita/gitarthakalita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Gitartha Kalita, Product Manager in Guwahati, India. I take products from messy problems to measured outcomes." width="100%">
+</picture>
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a product manager based in Guwahati, India. I work across discovery, strategy and delivery, and I like to be accountable for the outcome, not just the roadmap. Right now I'm building my own products the same way I'd run one for a client: define the outcome, test the problem, decide with evidence, then ship.
 
-<h1 align="center">Hi 👋, I'm Gitartha Kalita</h1>
-<h3 align="center">I am Product Designer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gitarthakalita&label=Profile%20views&color=0e75b6&style=flat" alt="gitarthakalita" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg">
+  <img src="assets/h-now-light.svg" alt="01 Now" width="100%">
+</picture>
 
-<p align="left"> <a href="https://twitter.com/_gitarthakalita" target="blank"><img src="https://img.shields.io/twitter/follow/_gitarthakalita?logo=twitter&style=for-the-badge" alt="_gitarthakalita" /></a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <img src="assets/now-light.svg" alt="Now: building the game Hunt to Hunted, exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
+</picture>
 
-- 🔭 I’m currently working on **Assam Entrepreneurs Network**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg">
+  <img src="assets/h-work-light.svg" alt="02 Selected work" width="100%">
+</picture>
 
-- 🌱 I’m currently learning **Reactjs, Nextjs, Nodejs, MongoDB, Rust, Golang**
+</div>
 
-- 👨‍💻 All of my projects are available at [https://gitarthakalita.com/projects](https://gitarthakalita.com/projects)
-
-<!-- - 📝 I regularly write articles on [https://gitarthakalita.com/blog](https://gitarthakalita.com/blog) -->
-
-- 💬 Ask me about **Product Design**
-
-- 📫 How to reach me **gitarhtakalita.prsnl@gmail.com**
-
-- 📄 Know about my experiences [https://gitarthakalita.com/resume](https://gitarthakalita.com/resume)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/_gitarthakalita" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_gitarthakalita" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/gitartha-kalita-6055911b6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gitartha-kalita-6055911b6" height="30" width="40" /></a>
-<a href="https://fb.com/gitartha.chrish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="gitartha.chrish" height="30" width="40" /></a>
-<a href="https://instagram.com/_gitarthakalita" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_gitarthakalita" height="30" width="40" /></a>
+<p align="center">
+<a href="https://gitarthakalita.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-hunt-dark.svg">
+  <img src="assets/card-hunt-light.svg" alt="Hunt to Hunted, a survival game in development. Hunt by day, survive the night, then face what you made. Steam first, mobile next." width="49%">
+</picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.khetibati.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-khetibati-dark.svg">
+  <img src="assets/card-khetibati-light.svg" alt="Khetibati, a live mobile app for farmers with expert advice, training and a bazaar, in Assamese and English. 10k+ downloads, 4.8 stars." width="49%">
+</picture></a>
+<br>
+<!-- <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-saas-dark.svg">
+  <img src="assets/card-saas-light.svg" alt="SaaS product idea in discovery. Problem interviews first, build second, with kill criteria set before day one." width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg">
+  <img src="assets/card-mobile-light.svg" alt="Mobile app idea in discovery. Same playbook: validate the problem, then decide whether to build." width="49%">
+</picture> -->
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<div align="center">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gitarthakalita&show_icons=true&locale=en&layout=compact" alt="gitarthakalita" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-how-dark.svg">
+  <img src="assets/h-how-light.svg" alt="03 How I work" width="100%">
+</picture>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gitarthakalita&show_icons=true&locale=en" alt="gitarthakalita" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.svg">
+  <img src="assets/loop-light.svg" alt="How I work: frame the outcome, discover with real users, decide with kill rules, ship in small slices, measure with evidence, then loop." width="100%">
+</picture>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gitarthakalita&" alt="gitarthakalita" /></p>
+</div>
+
+- **Outcome contract before roadmap.** Agree what should move, by how much and by when, then plan backwards.
+- **Discovery that can say no.** Every bet gets kill criteria before anything is built.
+- **Evidence labelled honestly.** Verified, reported, estimated or qualitative. I don't blend them.
+- **Ship small.** Slices that teach me something, not slices that just look like progress.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg">
+  <img src="assets/h-tools-light.svg" alt="04 Toolbox" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" alt="Toolbox: product discovery, strategy and metrics; Figma, Framer, JavaScript, React, Next.js, Node.js, Python, Firebase, PostgreSQL; Git, Docker, Postman, Linux." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-talk-dark.svg">
+  <img src="assets/h-talk-light.svg" alt="05 Say hello" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Let's build something measurable. Open to remote product roles, forward-deployed PM work and advisory." width="100%">
+</picture>
+
+<br>
+
+<a href="https://linkedin.com/in/gitartha-kalita-6055911b6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
+&nbsp;
+<a href="https://gitarthakalita.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg"><img src="assets/btn-website-light.svg" alt="Website" height="48"></picture></a>
+&nbsp;
+<a href="https://x.com/_gitarthakalita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img src="assets/btn-x-light.svg" alt="X" height="48"></picture></a>
+
+</div>
