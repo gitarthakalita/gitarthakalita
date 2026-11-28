@@ -11,15 +11,15 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 
 <div align="center">
 
-<!-- <picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg">
   <img src="assets/h-now-light.svg" alt="01 Now" width="100%">
-</picture> -->
+</picture>
 
-<!-- <picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img src="assets/now-light.svg" alt="Now: building a video game, exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
-</picture> -->
+  <img src="assets/now-light.svg" alt="Now: building a video game , exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg">
@@ -31,7 +31,7 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 <p align="center">
 <!-- <a href="https://gitarthakalita.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-hunt-dark.svg">
-  <img src="assets/card-hunt-light.svg" alt="Hunt to Hunted, a survival game in development. Hunt by day, survive the night, then face what you made. Steam first, mobile next." width="49%">
+  <img src="assets/card-hunt-light.svg" alt="A survival video game in development. Hunt by day, survive the night, then face what you made. Steam first, mobile next." width="49%">
 </picture></a> -->
 <a href="https://play.google.com/store/apps/details?id=com.khetibati.app"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-khetibati-dark.svg">
