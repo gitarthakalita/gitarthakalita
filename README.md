@@ -18,7 +18,7 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img src="assets/now-light.svg" alt="Now: building the game Hunt to Hunted, exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
+  <img src="assets/now-light.svg" alt="Now: building a video game, exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
 </picture>
 
 <picture>
@@ -57,15 +57,15 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.svg">
-  <img src="assets/loop-light.svg" alt="How I work: frame the outcome, discover with real users, decide with kill rules, ship in small slices, measure with evidence, then loop." width="100%">
+  <img src="assets/loop-light.svg" alt="How I work: frame the outcome, run discovery, prioritise and commit, ship an MVP and iterate, review results against the target." width="100%">
 </picture>
 
 </div>
 
-- **Outcome contract before roadmap.** Agree what should move, by how much and by when, then plan backwards.
-- **Discovery that can say no.** Every bet gets kill criteria before anything is built.
-- **Evidence labelled honestly.** Verified, reported, estimated or qualitative. I don't blend them.
-- **Ship small.** Slices that teach me something, not slices that just look like progress.
+- **Outcome first.** Before any roadmap work, I agree the target metric, the baseline and the timeframe with stakeholders.
+- **Discovery before delivery.** I interview users and test the riskiest assumption first. Every bet has kill criteria written down before build starts.
+- **Small, hypothesis-led releases.** Each release is scoped to test one assumption against the target metric.
+- **Honest reporting.** I label results as verified, reported, estimated or qualitative, and keep them separate in reviews.
 
 <div align="center">
 
