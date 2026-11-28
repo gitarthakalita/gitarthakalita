@@ -29,10 +29,10 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 </div>
 
 <p align="center">
-<a href="https://gitarthakalita.com"><picture>
+<!-- <a href="https://gitarthakalita.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-hunt-dark.svg">
   <img src="assets/card-hunt-light.svg" alt="Hunt to Hunted, a survival game in development. Hunt by day, survive the night, then face what you made. Steam first, mobile next." width="49%">
-</picture></a>
+</picture></a> -->
 <a href="https://play.google.com/store/apps/details?id=com.khetibati.app"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-khetibati-dark.svg">
   <img src="assets/card-khetibati-light.svg" alt="Khetibati, a live mobile app for farmers with expert advice, training and a bazaar, in Assamese and English. 10k+ downloads, 4.8 stars." width="49%">
