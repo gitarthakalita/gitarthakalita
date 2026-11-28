@@ -17,7 +17,7 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-daark.svg">
   <img src="assets/now-light.svg" alt="Now: building a video game, exploring a SaaS and a mobile app, open to remote product roles, forward-deployed PM work, consulting and advisory." width="100%">
 </picture>
 
