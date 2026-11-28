@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Selected work">
+<title>Selected work</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.hl{stroke-dasharray:1200;animation:d 1.2s ease-out .2s backwards}@keyframes d{from{stroke-dashoffset:1200}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<text class="m" x="8" y="42" font-size="22" font-weight="700" fill="#6BCB93">02</text>
+<text x="64" y="44" font-size="34" font-weight="800" fill="#F1F3FA" letter-spacing="-.5">Selected work</text>
+<line class="hl" x1="316" y1="32" x2="1176" y2="32" stroke="#272B4D" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1186" cy="32" r="6" fill="#6BCB93"/>
+
+</svg>
