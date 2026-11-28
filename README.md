@@ -11,10 +11,10 @@ I'm a product manager based in Guwahati, India. I work across discovery, strateg
 
 <div align="center">
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg">
   <img src="assets/h-now-light.svg" alt="01 Now" width="100%">
-</picture>
+</picture> -->
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
